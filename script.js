@@ -13,7 +13,7 @@ function mostrarProdutos(produtos) {
 }
 
 function buscarProdutos() {
-    fetch('/api/produtos')
+    fetch('https://vitrine-no-ar-two.vercel.app/api/produto')
     .then(function (resposta) {
       return resposta.json();
     })
