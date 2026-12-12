@@ -9,7 +9,7 @@ const produtos = [
     id: 2,
     title: 'Camiseta Olá, mundo',
     price: 59.9,
-    image: 'https://montink.com/loja-progmatico10/camisa-hello-world-preta-mhmbb'
+    image: 'https://www.etsy.com/pt/listing/1616031482/camiseta-de-tecnologia-engracada-you-had'
   }
 ];
 
